@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionHub - Home</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="top-banner">Mega Sale! Free Delivery on Orders ₹999+</div>
+    <header>
+        <div class="header-content">
+            <div class="logo" onclick="location.href='index.html'">FashionHub</div>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search products..." oninput="searchProducts()">
+                <button class="search-btn">Search</button>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="location.href='admin-login.html'">Admin</button>
+                <button class="icon-btn" onclick="location.href='cart.html'">
+                    Cart <span class="badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-bar">
+        <div class="nav-content">
+            <div class="nav-item active" onclick="filterCategory('all')">All</div>
+            <div class="nav-item" onclick="filterCategory('women')">Women</div>
+            <div class="nav-item" onclick="filterCategory('men')">Men</div>
+        </div>
+    </nav>
+
+    <main class="products-grid" id="products-container">
+        <!-- Products will be loaded here -->
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

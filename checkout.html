@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FashionHub</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header><!-- Same --></header>
+    <main>
+        <h1>Checkout</h1>
+        <form id="checkout-form">
+            <input type="text" placeholder="Name" required>
+            <input type="tel" placeholder="Phone" required>
+            <textarea placeholder="Address" required></textarea>
+            
+            <div class="payment-options">
+                <div class="payment-option selected" onclick="selectPayment('cod')">Cash on Delivery</div>
+                <div class="payment-option" onclick="selectPayment('upi')">UPI Payment</div>
+            </div>
+            
+            <div id="upi-details" style="display:none;">
+                <p>UPI ID: naynapatil1209@okaxis</p>
+                <input type="file" id="screenshot" accept="image/*">
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Place Order</button>
+        </form>
+    </main>
+    <script src="assets/js/checkout.js"></script>
+</body>
+</html>
